@@ -1,0 +1,14 @@
+[
+  {
+    "timestamp": "2026-06-09T08:00:00Z",
+    "city": "Bangalore",
+    "temperature_c": 24.5,
+    "humidity_pct": 78
+  },
+  {
+    "timestamp": "2026-06-09T08:00:00Z",
+    "city": "Dehradun",
+    "temperature_c": 18.2,
+    "humidity_pct": 65
+  }
+]
